@@ -1,0 +1,18 @@
+mutation SaveUnbilledExpenses {
+    saveUnbilledExpenses {
+        id
+        description
+        location
+        operationAmount
+        totalAmount
+        monthlyAmount
+        sourceCurrencyAmount
+        currentInstallment
+        totalInstallments
+        date
+        referenceCode
+        installmentsFulfilled
+        createdAt
+        updatedAt
+    }
+}

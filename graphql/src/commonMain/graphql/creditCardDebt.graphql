@@ -1,0 +1,53 @@
+query GetCreditCardsDebt {
+    getCreditCardsDebt {
+        creditCards {
+            billedStatements {
+                billingPeriodEnd
+                billingPeriodStart
+                total
+                transactions {
+                    calculatedTotal
+                    parsedTotal
+                    reference
+                    transactions {
+                        creditCard
+                        currentInstallment
+                        date
+                        description
+                        location
+                        monthlyAmount
+                        operationAmount
+                        reference
+                        referenceCode
+                        totalAmount
+                        totalInstallments
+                    }
+                }
+            }
+            creditCard
+            unbilledStatements {
+                total
+                transactions {
+                    calculatedTotal
+                    parsedTotal
+                    reference
+                    transactions {
+                        creditCard
+                        currentInstallment
+                        date
+                        description
+                        monthlyAmount
+                        location
+                        operationAmount
+                        reference
+                        referenceCode
+                        totalAmount
+                        totalInstallments
+                    }
+                }
+            }
+        }
+        month
+        totalDebt
+    }
+}
